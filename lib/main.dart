@@ -13,5 +13,6 @@ void main() async {
     anonKey: SupabaseConstants.supabaseAnonKey,
   );
 
-  runApp(const ProviderScope(child: VentureBridgeApp()));
+  runApp(const ProviderScope(child: VentureBridgeApp())); 
+  
 }
