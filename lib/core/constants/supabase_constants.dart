@@ -4,10 +4,10 @@
 // ============================================================
 class SupabaseConstants {
   // 🔑 استبدل بـ Project URL من Supabase → Settings → API
-  static const String supabaseUrl = 'https://ufycrzqplhzdvsozlrvt.supabase.co';
+  static const String supabaseUrl = String.fromEnvironment('SUPABASE_URL');
 
   // 🔑 استبدل بـ anon public key
-  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmeWNyenFwbGh6ZHZzb3pscnZ0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM0MzU4NTQsImV4cCI6MjA4OTAxMTg1NH0._Wz3M63F5RFtXru2Pt1Oa7YU1a2aYFkZebn1Lyd0j3M';
+  static const String supabaseAnonKey = String.fromEnvironment('SUPABASE_ANON_KEY');
 
   // ── أسماء الجداول ──────────────────────────────────────
   static const String profilesTable      = 'profiles';
